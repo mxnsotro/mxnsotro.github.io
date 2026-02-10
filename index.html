@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayelenne P. Fernández - Veloire Atelier</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon-veloire-2.png" type="image-png">
+    <!-- --- ---- -->
+    <meta name="theme-color" content="#36050e">
+    <!-- --- --- -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="#36050e">
+</head>
+<body>
+<!-- 
+==============================================
+╔════════════════════════════════════════════╗
+║      CÓDIGO FUENTE DE VELOIRE ATELIER      ║
+╚════════════════════════════════════════════╝
+----------------------------------------------
+Este código fue creado con mucho cariño y 
+dedicación.
+Fusionamos creatividad, delicadeza y 
+atención al detalle para ofrecer una propuesta 
+única y distinguida.
+El arte de transformar lo simple en algo 
+extraordinario es lo que nos impulsa, creando 
+vivencias que perduran.
+
+No modificar sin permiso. ¡Bienvenido(a)!
+==============================================
+-->
+
+    <!-- --- SLOPC - Veloire --- -->
+    <div class="desktop-blocker">
+        <p>Esta experiencia está optimizada para dispositivos móviles. Para verla en una computadora, por favor usa el modo dispositivo en las herramientas de desarrollar o ajusta el tamaño de tu ventana a un ancho similar al de un celular. Si estás usando un celular, asegúrate de tenerlo en posición vertical ("portrait").</p>
+        <h2>Gracias por la comprensión.</h2>
+        <h1>Veloire Atelier</h1>
+    </div>
+
+    <!-- --- IP --- -->
+    <div class="preloader">
+        <div class="progress-bar"></div>
+
+        <div class="preloader-copy">
+            <h3>Veloire Atelier</h3>
+        </div>
+    </div>
+
+    <!-- --- PH --- -->
+    <div class="preloader-header">
+        <a href="#">Ayelenne</a>
+    </div>
+
+    <!-- --- H --- -->
+    <section class="hero-texto">
+        <div class="hero-wrapper">
+            <div class="hero-paragraph">
+                <p class="hero-paragraph-text">
+                    Dicen que <span class="text">para siempre</span> puede encontrarse en la brevedad de un instante. Quince años pueden transcurrir en un segundo, pero el recuerdo de esta noche deseo conservarlo. Este será un momento crucial en mi vida, una etapa que simboliza el comienzo de nuevos caminos. Por eso, deseo compartirlo contigo. Te invito a unirte a la celebración y formar parte de este instante tan significativo para mí…
+                </p>
+            </div>
+        </div>
+        <div class="hero-background">
+            <img src="Fondo-Aye-1.png" alt="" class="hero-background-image">
+        </div>
+    </section>
+
+    <!-- --- MS --- -->
+    <section class="music-container">
+        <h4 class="play-text animate-text-play">Dale play y deslizá...</h4>
+        <div class="music-player-container">
+            <div class="title-music-container">
+        </div>
+        <div class="controls-music-container">
+            <div class="progress-song-container">
+                <div class="progress-bar-music">
+                    <span class="progress"></span>
+                </div>
+            </div>
+            <div class="time-container">
+                <span class="time-left" id="CurrentSongTime"></span>
+                <span class="time-left" id="SongLength"></span>
+            </div>
+            </div>
+            <audio controls preload="metadata" src="Alices Theme From _Alice in Wonderland__Soundtrack Version.mp3"></audio>
+            <div class="main-song-controls">
+                <img src="Backward.svg" alt="" class="icon" id="Back10">
+                <img src="Play.svg" alt="" class="icon" id="PlayPause">
+                <img src="Forward.svg" alt="" class="icon" id="Plus10">
+            </div>
+        </div>
+    </section>
+
+    <!-- --- AS --- -->
+    <section class="arrow-container">
+        <h1 class="arrow animate-text-play">&darr;</h1>
+    </section>
+
+    <!-- --- C --- -->
+    <section class="conextion">
+        <img src="Fondo-Aye-Dec-Conextion.png" alt="">
+        <h1 class="details animate-text-play">Más detalles &darr;</h1>
+    </section>
+
+    <!-- --- S2I --- -->
+    <section class="section-2-intro">
+        <img src="Fondo-AYE-Final-Extend.png" alt="">
+
+        <div class="container overlay-countdown-2">
+            <img src="icono-mascara-tarjeta-aye.PNG" alt="" class="section-2-icon icon-mascara">
+            <h1 class="animate-text">Fiesta</h1>
+            <p class="animate-text">Domingo, 22 de marzo, 20h</p>
+            <p class="back"></p>
+        </div>
+
+        <div class="container overlay-countdown">
+            <img src="icono-vidriera-tarjeta-aye.PNG" alt="" class="section-2-icon icon-vidriera">
+            <h1 class="animate-text">Misa</h1>
+            <p class="animate-text">Marzo 22 a las 20h</p>
+            <p class="back"></p>
+            <div class="countdown countdown-2">
+            <div>
+                <p id="days-2">35</p>
+                    <span>días</span>
+                </div>
+                <div>
+                    <p id="hours-2">23</p>
+                    <span>horas</span>
+                </div>
+                <div>
+                    <p id="min-2">50</p>
+                    <span>min</span>
+                </div>
+                <div>
+                    <p id="sec-2">50</p>
+                    <span>seg</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- S2T --- -->
+    <section class="section-2-hero">
+        <div class="section-2-hero-img">
+            <img src="img_pin2.jpg" alt="">
+        </div>
+
+        <div class="section-2-hero-header">
+        </div>
+
+        <canvas class="section-2-canvas"></canvas>
+
+        <div class="section-2-content">
+            <h2 class="ubicacion animate-text">Ubicación Fiesta</h2>
+            <p class="fecha-limite animate-text">Centro de eventos Anahi</p>
+            <a href="https://maps.app.goo.gl/SHXSDrudvGSigoQW9" class="btn-simple" target="_blank">Ver</a>
+
+            <div class="countdown-1">
+                <div>
+                    <p id="days">35</p>
+                    <span>días</span>
+                </div>
+                <div>
+                    <p id="hours">23</p>
+                    <span>horas</span>
+                </div>
+                <div>
+                    <p id="min">50</p>
+                    <span>min</span>
+                </div>
+                <div>
+                    <p id="sec">50</p>
+                    <span>seg</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- ES --- -->
+    <div class="extra-space">
+        <h2 class="confirmar animate-text">Confirmar Asistencia</h2>
+        <p class="fecha-limite animate-text">Hasta el 8 de marzo</p>
+        <a href="https://wa.link/643p5z" class="btn-simple" target="_blank">Confirmar</a>
+    </div>
+
+    <!-- --- S3 --- -->
+    <section class="about">
+        <img src="Fondo-Aye-Final-3-Complete.png" alt="" class="section-3-background">
+    </section>
+
+    <!-- --- VF --- -->
+    <footer class="veloire-footer">
+        <hr class="divider-footer">
+
+        <div class="text-header-container">
+            <div class="text-header">
+                <h1 class="footer-logo">VELOIRE</h1>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <div class="copyright-info">
+                <p>©2026 VELOIRE ATELIER</p>
+                <a>Sofía & Benjamín</a>
+            </div>
+            <div class="credits">
+                <a href="https://www.instagram.com/veloireatelier?igsh=MTZqdXBmdnpuYWhvZQ==" target="_blank">CONTACTO &#8599;&#65038;</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- FN --- -->
+    <div class="nav-veloire">
+        <h5>Veloire</h5>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js" integrity="sha512-4a56NRIrhn/ePBdSSNfwsmL+eZt/uCXEb7s+3B8tg/tDiywDMKb5u2QCdhsYQtEkUMPGE5GUVbZYqgKeRzJ7yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://cdn.jsdelivr.net/npm/splitting@1.1.0/dist/splitting.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+    <script type="importmap">
+    {
+    "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js"
+        }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
